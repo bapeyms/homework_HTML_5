@@ -1,0 +1,44 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(242, 242, 242);
+}
+h2 {
+    text-align: center;
+    margin-top: 2%;
+}
+h4 {
+    text-align: center;
+    margin-top: 0.5%;
+}
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 1%;
+    padding-bottom: 1%;
+}
+.container {
+    border: 2.5px solid rgb(177, 176, 176);
+    border-radius: 40px;
+    padding: 30px 20px 30px 20px;
+    margin-top: 0.5%;
+}
+.container img{
+    width: 200px;
+    height: auto;
+}
+.container p {
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+}
+hr{
+    border: none;
+    background-color: rgb(202, 200, 200);
+    height: 2.5px;
+    margin-left: 40px;
+    margin-right: 40px;
+}

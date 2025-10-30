@@ -1,0 +1,55 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+footer{
+    background-color:rgb(26, 62, 110);
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin: 1em;
+    padding-top: 3em;
+    height: 15em;
+}
+.lists ul:not(.photolist){
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+}
+.lists{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 17em;
+    border-bottom: 1px solid white;
+    padding-bottom: 1em;
+}
+.lists li:hover {
+    text-decoration: underline;
+}
+.photolist{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    padding-right: 2em;
+}
+.images{
+    width: 2.5em;
+    height: 2.5em;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: background-image 0.3s;
+}
+.images:nth-child(1){background-image: url(footer_icons/fb_gray.png);}
+.images:nth-child(1):hover{background-image: url(footer_icons/fb.png);}
+.images:nth-child(2){background-image: url(footer_icons/insta_gray.png);}
+.images:nth-child(2):hover{background-image: url(footer_icons/insta.png);}
+.images:nth-child(3){background-image: url(footer_icons/youtube_gray.png);}
+.images:nth-child(3):hover{background-image: url(footer_icons/youtube.png);}
+p{
+    text-align: center;
+}
